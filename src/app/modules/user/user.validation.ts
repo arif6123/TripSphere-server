@@ -6,7 +6,7 @@ export const createUserZodSchema = z.object({
         .string({ error: "Name must be string" })
         .min(2, { message: "Name must be at least 2 characters long." })
         .max(50, { message: "Name cannot exceed 50 characters." }),
-    // name: z.object({
+    // name: z.object({ 
     //     firstName: z.string({ error: "Name must be string" })
     //         .min(2, { message: "Name must be at least 2 characters long." })
     //         .max(50, { message: "Name cannot exceed 50 characters." }),
@@ -47,7 +47,7 @@ export const createUserZodSchema = z.object({
         .string({ error: "Address must be string" })
         .max(200, { message: "Address cannot exceed 200 characters." })
         .optional()
-})
+})  
 export const updateUserZodSchema = z.object({
     name: z
         .string({ error: "Name must be string" })

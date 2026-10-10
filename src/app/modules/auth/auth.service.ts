@@ -160,11 +160,7 @@ const changePassword = async (oldPassword: string, newPassword: string, decodedT
     user!.password = await bcryptjs.hash(newPassword, Number(envVars.BCRYPT_SALT_ROUND))
 
     user!.save();
-
-
 }
-
-//user - login - token (email, role, _id) - booking / payment / booking / payment cancel - token 
 
 export const AuthServices = {
     // credentialsLogin,
